@@ -1,0 +1,10 @@
+.claude
+CLAUDE.local.md
+.env
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+*.tfplan
